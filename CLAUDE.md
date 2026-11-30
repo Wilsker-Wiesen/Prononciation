@@ -45,7 +45,8 @@ Auftraggeber und Nutzer: Jan Wilsker-Wiesen, Lehrer für Französisch und Sport 
 ```
 ~/Developer/Prononciation/                      (Jans Mac)
 ├── Aussprache-App - Audiomaterial Découvertes/ (Klett, privat; Import/Découvertes 1–4/ mit wortliste.tsv + Clips)
-├── _Briefkasten/an_Material.md, an_Code.md      (Austausch mit der Material-Sitzung im Cowork-Chat)
+├── HERSTELLUNG.md                               (Werkstattbericht: Herkunft, Parameter, Fallstricke des Materials)
+├── _Briefkasten/                                (stillgelegt seit 01.12.2026, keine Material-Sitzung mehr)
 ├── PROMPT_fuer_Claude_Code.md                   (Übergabe der Material-Sitzung)
 ├── Pakete/                                      (fertige ZIPs, nie ins Repo)
 └── Prononciation/                               (dieses Repository)
@@ -56,6 +57,12 @@ Auftraggeber und Nutzer: Jan Wilsker-Wiesen, Lehrer für Französisch und Sport 
 - Pakete bauen (auf dem Mac, nur Python-Standardbibliothek), ein Paket je Band:
   `python3 Prononciation/tools/build-packs.py "Aussprache-App - Audiomaterial Découvertes/Import/Découvertes 1" "Pakete/Bände"`
 - Aufs iPad: AirDrop, dann in der App unter Pakete mehrere ZIPs auf einmal importieren.
+- Die Material-Sitzung ist beendet; Material und Gerüste erzeugt die Code-Sitzung selbst nach `HERSTELLUNG.md`
+  (bleibt außerhalb des Repos, Inhalte daraus nicht übernehmen). Dauerhafte Regeln:
+  - Dateinamen vor jedem Vergleich oder Löschen auf NFC normalisieren (macOS liefert teils NFD; einmal ~230 Clips
+    fälschlich gelöscht). Vor dem Löschen Schnittzeiten sichern.
+  - Abschnittsnamen nur so, wie das Buch sie setzt; im Zweifel leer lassen.
+  - Jede Vorbildaufnahme (Clip oder TTS) mit dem Erkenner gegenprüfen (TTS: ≥ 80).
 - Mac-Zugriff aus der Cloud: Jan startet `~/.local/bin/claude remote-control` in `~/Developer/Prononciation`; dann
   Sitzung in dieser Umgebung anlegen und ihr Aufträge schicken (Klett-Material bleibt dort).
 
@@ -81,15 +88,15 @@ Sprechen (Training), Hörverstehen (`src/game/listening.ts`, `ListeningView`), S
 `PuzzleView`, nur Sätze mit 3–10 Wörtern). Lektionsart „Vokabeln“/„Einzelsätze“ aus Titel oder Inhalt (`lessonKind.ts`);
 Abschnitte in Buchreihenfolge (`groupBySection`). Abschnittsnamen nur so, wie das Buch sie setzt (Material-Sitzung, 21.10.2026).
 
-## Geplante Neuausrichtung (Idee vom 30.11.2026, noch nicht begonnen)
+## Neuausrichtung auf eigene Inhalte (seit 30.11.2026)
 
 Eigenständige App ohne Lizenzfragen, frei an Lernende weitergebbar, inhaltlich passend zu Découvertes 1–4:
 eigene Übungen je Unité (15–25 Einträge: Wörter, kurze Sätze, Minimalpaare mit Lautschwerpunkt), eigene Vorbildstimme.
 Nicht übernehmen: Klett-Audio, Lektions- und Beispielsätze, Vokabelliste als Ganzes (Datenbankschutz § 87b UrhG).
-Frei: Themen, Kommunikationsziele, Grammatik, einzelne Grundwortschatz-Wörter in eigenen Sätzen. Gerüst je Unité
-(nur Themen/Grammatik/Laute) liefert die Material-Sitzung. Offen bei Jan: Nennung „passend zu Découvertes 1, Unité 3“
-oder neutral nach Lernjahr/Thema; Gegenleser (Muttersprache); erst Probe mit 2 Unités aus Band 1. Klett-Import bleibt
-als private Funktion.
+Frei: Themen, Kommunikationsziele, Grammatik, einzelne Grundwortschatz-Wörter in eigenen Sätzen. Das Gerüst je Unité
+(Themen, Grammatik, Lautschwerpunkte) baut die Code-Sitzung selbst; Quellen und Regeln: `HERSTELLUNG.md`, Abschnitt 8.
+Stand: Lernjahr 1, Unité 1–6 fertig (`src/content/units.ts`), noch nicht gegengelesen. Offen bei Jan: Gegenleser
+(Muttersprache). Klett-Import bleibt als private Funktion.
 Jan (30.11.2026): Wortschatz muss zum Lernstand passen; Orientierung an den Klett-Wortlisten ist gewollt und legitim
 (ähnliche Progression auch in anderen Lehrwerken). Umsetzung: Klett-Liste nur lokal als Filter „welche Wörter sind bis
 Unité X bekannt“, Sätze selbst formulieren, Liste nicht abbilden (keine Übersetzungen, Reihenfolge, Vollständigkeit).
