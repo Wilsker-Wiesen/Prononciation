@@ -81,7 +81,17 @@ Sprechen (Training), Hörverstehen (`src/game/listening.ts`, `ListeningView`), S
 `PuzzleView`, nur Sätze mit 3–10 Wörtern). Lektionsart „Vokabeln“/„Einzelsätze“ aus Titel oder Inhalt (`lessonKind.ts`);
 Abschnitte in Buchreihenfolge (`groupBySection`). Abschnittsnamen nur so, wie das Buch sie setzt (Material-Sitzung, 21.10.2026).
 
-## Offene Punkte (Stand 21.10.2026)
+## Geplante Neuausrichtung (Idee vom 30.11.2026, noch nicht begonnen)
+
+Eigenständige App ohne Lizenzfragen, frei an Lernende weitergebbar, inhaltlich passend zu Découvertes 1–4:
+eigene Übungen je Unité (15–25 Einträge: Wörter, kurze Sätze, Minimalpaare mit Lautschwerpunkt), eigene Vorbildstimme.
+Nicht übernehmen: Klett-Audio, Lektions- und Beispielsätze, Vokabelliste als Ganzes (Datenbankschutz § 87b UrhG).
+Frei: Themen, Kommunikationsziele, Grammatik, einzelne Grundwortschatz-Wörter in eigenen Sätzen. Gerüst je Unité
+(nur Themen/Grammatik/Laute) liefert die Material-Sitzung. Offen bei Jan: Nennung „passend zu Découvertes 1, Unité 3“
+oder neutral nach Lernjahr/Thema; Gegenleser (Muttersprache); erst Probe mit 2 Unités aus Band 1. Klett-Import bleibt
+als private Funktion.
+
+## Offene Punkte (Stand 30.11.2026)
 
 - iPad-Test durch Jan: 10 Aufnahmen hintereinander (nach Umbau auf gemeinsamen AudioContext); Meldungstext bei Fehlern erfragen.
 - Band-Pakete mit Spalte „Abschnitt“ neu bauen und importieren.
