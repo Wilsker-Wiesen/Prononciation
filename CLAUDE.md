@@ -29,7 +29,7 @@ Auftraggeber und Nutzer: Jan Wilsker-Wiesen, Lehrer für Französisch und Sport 
 - **Lehrwerk-Lautschrift** (`ipaRef`) wird nur angezeigt. Bewertet wird immer mit der eigenen Transkription, weil nur sie
   Wortgrenzen, stumme Endungen und Liaison markiert. `ipa` ist dagegen eine Vorgabe der Lehrkraft und ersetzt die Transkription.
 - **Vorbild abspielen** (`src/audio/modelVoice.ts`): Paket-Aufnahme → vorab erzeugte Vorbildstimme (`public/tts/`, Piper siwis,
-  6 Wörter Kokoro; geprüft mit dem Erkenner, alle ≥ 80) → Gerätestimme. Neu erzeugen: Workflow `tts.yml`, übernehmen mit
+  7 Texte Kokoro; geprüft mit dem Erkenner, Mittel 98, zwei Sätze 76/78 – siehe `public/tts/PRUEFLISTE.txt`) → Gerätestimme. Neu erzeugen: Workflow `tts.yml`, übernehmen mit
   `tools/tts-install.py`.
 - **Aufnahme** (`src/audio/recorder.ts`): ein gemeinsamer AudioContext für alle Aufnahmen (iOS begrenzt Kontexte),
   parallel MediaRecorder als Rückfall, falls der Audio-Graph keine Daten liefert. Kein `navigator.audioSession` setzen
