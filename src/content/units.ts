@@ -8,7 +8,7 @@
 import { PACK_FORMAT_VERSION, type Pack } from '../types/content';
 
 /** Bei inhaltlichen Änderungen erhöhen: Die Pakete werden dann neu installiert. */
-export const UNITS_VERSION = 1;
+export const UNITS_VERSION = 2;
 
 export const UNITS_PACK_IDS = { lj1: 'pack_lj1' } as const;
 
@@ -105,6 +105,88 @@ export function lernjahr1Pack(): Pack {
               { id: 'u2_s5', fr: 'Au club, on prépare une pièce de théâtre.', de: 'In der AG bereiten wir ein Theaterstück vor.' },
               { id: 'u2_s6', fr: 'On danse et on chante ensemble.', de: 'Wir tanzen und singen zusammen.' },
               { id: 'u2_s7', fr: 'Désolé, plus tard, je travaille.', de: 'Tut mir leid, später, ich arbeite.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj1_u3',
+        title: 'Unité 3 – En famille',
+        sections: [
+          { id: 'u3_z', title: 's oder z? ils‿ont – ils sont' },
+          { id: 'u3_nas', title: 'Nasale: an, en, on' },
+          { id: 'u3_e', title: 'Offenes [ɛ]: è, ê, ai' },
+        ],
+        vocab: [
+          { id: 'u3_01', fr: 'ils ont', de: 'sie haben', sectionId: 'u3_z', tags: ['liaison'], contrast: 'ils sont' },
+          { id: 'u3_02', fr: 'elles sont', de: 'sie sind', sectionId: 'u3_z', contrast: 'elles ont' },
+          { id: 'u3_03', fr: 'Nous avons une surprise.', de: 'Wir haben eine Überraschung.', sectionId: 'u3_z', tags: ['liaison'] },
+          { id: 'u3_04', fr: 'Voilà nos invités.', de: 'Da sind unsere Gäste.', sectionId: 'u3_z', tags: ['liaison'] },
+          { id: 'u3_05', fr: 'Ce sont vos amis ?', de: 'Sind das eure Freunde?', sectionId: 'u3_z', tags: ['liaison'] },
+          { id: 'u3_06', fr: 'une maison', de: 'ein Haus', sectionId: 'u3_z' },
+          { id: 'u3_07', fr: 'un enfant', de: 'ein Kind', sectionId: 'u3_nas', tags: ['nasal', 'liaison'] },
+          { id: 'u3_08', fr: 'le grand-père', de: 'der Großvater', sectionId: 'u3_nas', tags: ['nasal'] },
+          { id: 'u3_09', fr: 'maintenant', de: 'jetzt', sectionId: 'u3_nas', tags: ['nasal'] },
+          { id: 'u3_10', fr: 'On mange en famille.', de: 'Wir essen mit der Familie.', sectionId: 'u3_nas', tags: ['nasal'] },
+          { id: 'u3_11', fr: 'Bonjour, les enfants !', de: 'Hallo, Kinder!', sectionId: 'u3_nas', tags: ['nasal', 'liaison'] },
+          { id: 'u3_12', fr: 'une mère', de: 'eine Mutter', sectionId: 'u3_e' },
+          { id: 'u3_13', fr: 'un père', de: 'ein Vater', sectionId: 'u3_e' },
+          { id: 'u3_14', fr: 'une fête', de: 'ein Fest', sectionId: 'u3_e' },
+          { id: 'u3_15', fr: 'C’est très bien !', de: 'Das ist sehr gut!', sectionId: 'u3_e' },
+          { id: 'u3_16', fr: 'Joyeux anniversaire !', de: 'Alles Gute zum Geburtstag!', sectionId: 'u3_e' },
+        ],
+        texts: [
+          {
+            id: 'lj1_u3_t1',
+            title: 'Une fête surprise',
+            sentences: [
+              { id: 'u3_s1', fr: 'Aujourd’hui, c’est l’anniversaire de Malik.', de: 'Heute hat Malik Geburtstag.' },
+              { id: 'u3_s2', fr: 'Les grands-parents préparent une fête.', de: 'Die Großeltern bereiten ein Fest vor.' },
+              { id: 'u3_s3', fr: 'Lina invite les copains.', de: 'Lina lädt die Freunde ein.' },
+              { id: 'u3_s4', fr: 'Voilà un gâteau avec onze bougies.', de: 'Hier ist ein Kuchen mit elf Kerzen.' },
+              { id: 'u3_s5', fr: 'Malik arrive. Surprise !', de: 'Malik kommt. Überraschung!' },
+              { id: 'u3_s6', fr: 'Les invités ont des cadeaux.', de: 'Die Gäste haben Geschenke.' },
+              { id: 'u3_s7', fr: 'On mange le gâteau dans le jardin.', de: 'Wir essen den Kuchen im Garten.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj1_u4',
+        title: 'Unité 4 – Une journée',
+        sections: [
+          { id: 'u4_h', title: 'Stummes h: une heure' },
+          { id: 'u4_r', title: 'r am Wortende hörbar' },
+          { id: 'u4_al', title: 'aller: je vais, ils vont' },
+        ],
+        vocab: [
+          { id: 'u4_01', fr: 'une heure', de: 'eine Stunde', sectionId: 'u4_h', tags: ['h-muet'] },
+          { id: 'u4_02', fr: 'Quelle heure est-il ?', de: 'Wie spät ist es?', sectionId: 'u4_h', tags: ['h-muet'] },
+          { id: 'u4_03', fr: 'Il est une heure.', de: 'Es ist ein Uhr.', sectionId: 'u4_h', tags: ['h-muet'] },
+          { id: 'u4_04', fr: 'Le cours commence à huit heures.', de: 'Der Unterricht fängt um acht Uhr an.', sectionId: 'u4_h', tags: ['h-muet'] },
+          { id: 'u4_05', fr: 'le soir', de: 'abends', sectionId: 'u4_r', tags: ['r'] },
+          { id: 'u4_06', fr: 'toujours', de: 'immer', sectionId: 'u4_r', tags: ['r', 'u-ou'] },
+          { id: 'u4_07', fr: 'un cauchemar', de: 'ein Albtraum', sectionId: 'u4_r', tags: ['r'] },
+          { id: 'u4_08', fr: 'un rêve', de: 'ein Traum', sectionId: 'u4_r', tags: ['r'] },
+          { id: 'u4_09', fr: 'Je rentre le soir.', de: 'Ich komme abends nach Hause.', sectionId: 'u4_r', tags: ['r'] },
+          { id: 'u4_10', fr: 'Je vais au cinéma.', de: 'Ich gehe ins Kino.', sectionId: 'u4_al' },
+          { id: 'u4_11', fr: 'Tu vas à la piscine ?', de: 'Gehst du ins Schwimmbad?', sectionId: 'u4_al' },
+          { id: 'u4_12', fr: 'ils vont', de: 'sie gehen', sectionId: 'u4_al', contrast: 'il va' },
+          { id: 'u4_13', fr: 'Nous allons au concert.', de: 'Wir gehen ins Konzert.', sectionId: 'u4_al', tags: ['liaison'] },
+          { id: 'u4_14', fr: 'On y va !', de: 'Auf geht’s!', sectionId: 'u4_al', tags: ['liaison'] },
+        ],
+        texts: [
+          {
+            id: 'lj1_u4_t1',
+            title: 'Une journée au collège',
+            sentences: [
+              { id: 'u4_s1', fr: 'Le matin, je vais au collège en bus.', de: 'Morgens fahre ich mit dem Bus zur Schule.' },
+              { id: 'u4_s2', fr: 'D’abord, on a cours d’allemand.', de: 'Zuerst haben wir Deutsch.' },
+              { id: 'u4_s3', fr: 'À midi, on mange à la cantine.', de: 'Mittags essen wir in der Kantine.' },
+              { id: 'u4_s4', fr: 'L’après-midi, on a une interrogation écrite.', de: 'Nachmittags schreiben wir eine Klassenarbeit.' },
+              { id: 'u4_s5', fr: 'Après les cours, je rentre à la maison.', de: 'Nach dem Unterricht gehe ich nach Hause.' },
+              { id: 'u4_s6', fr: 'Tu es libre mercredi ?', de: 'Hast du am Mittwoch Zeit?' },
+              { id: 'u4_s7', fr: 'Oui, on va à la piscine ensemble !', de: 'Ja, wir gehen zusammen ins Schwimmbad!' },
             ],
           },
         ],
