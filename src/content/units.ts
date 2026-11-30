@@ -8,7 +8,7 @@
 import { PACK_FORMAT_VERSION, type Pack } from '../types/content';
 
 /** Bei inhaltlichen Änderungen erhöhen: Die Pakete werden dann neu installiert. */
-export const UNITS_VERSION = 2;
+export const UNITS_VERSION = 3;
 
 export const UNITS_PACK_IDS = { lj1: 'pack_lj1' } as const;
 
@@ -187,6 +187,86 @@ export function lernjahr1Pack(): Pack {
               { id: 'u4_s5', fr: 'Après les cours, je rentre à la maison.', de: 'Nach dem Unterricht gehe ich nach Hause.' },
               { id: 'u4_s6', fr: 'Tu es libre mercredi ?', de: 'Hast du am Mittwoch Zeit?' },
               { id: 'u4_s7', fr: 'Oui, on va à la piscine ensemble !', de: 'Ja, wir gehen zusammen ins Schwimmbad!' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj1_u5',
+        title: 'Unité 5 – Le spectacle',
+        sections: [
+          { id: 'u5_pr', title: 'prendre: Plural am Stamm hörbar' },
+          { id: 'u5_eur', title: 'Preise: Bindung vor euros' },
+          { id: 'u5_u', title: 'u oder ou?' },
+        ],
+        vocab: [
+          { id: 'u5_01', fr: 'il prend', de: 'er nimmt', sectionId: 'u5_pr', tags: ['3pl'], contrast: 'ils prennent' },
+          { id: 'u5_02', fr: 'ils prennent', de: 'sie nehmen', sectionId: 'u5_pr', tags: ['3pl'], contrast: 'il prend' },
+          { id: 'u5_03', fr: 'Je ne comprends pas.', de: 'Ich verstehe nicht.', sectionId: 'u5_pr', tags: ['nasal'] },
+          { id: 'u5_04', fr: 'Vous prenez une crêpe ?', de: 'Nehmt ihr eine Crêpe?', sectionId: 'u5_pr' },
+          { id: 'u5_05', fr: 'Nous prenons deux billets.', de: 'Wir nehmen zwei Eintrittskarten.', sectionId: 'u5_pr' },
+          { id: 'u5_06', fr: 'Ça fait deux euros.', de: 'Das macht zwei Euro.', sectionId: 'u5_eur', tags: ['liaison'] },
+          { id: 'u5_07', fr: 'six euros', de: 'sechs Euro', sectionId: 'u5_eur', tags: ['liaison'] },
+          { id: 'u5_08', fr: 'neuf euros', de: 'neun Euro', sectionId: 'u5_eur' },
+          { id: 'u5_09', fr: 'Combien coûte la glace ?', de: 'Wie viel kostet das Eis?', sectionId: 'u5_eur', tags: ['u-ou'] },
+          { id: 'u5_10', fr: 'tu', de: 'du', sectionId: 'u5_u', tags: ['u-ou'], contrast: 'tout' },
+          { id: 'u5_11', fr: 'tout le monde', de: 'alle', sectionId: 'u5_u', tags: ['u-ou'] },
+          { id: 'u5_12', fr: 'une buvette', de: 'ein Getränkestand', sectionId: 'u5_u', tags: ['u-ou'] },
+          { id: 'u5_13', fr: 'un jus de fruits', de: 'ein Fruchtsaft', sectionId: 'u5_u', tags: ['u-ou'] },
+          { id: 'u5_14', fr: 'Tu as soif ?', de: 'Hast du Durst?', sectionId: 'u5_u', tags: ['u-ou'] },
+          { id: 'u5_15', fr: 'Merci beaucoup !', de: 'Vielen Dank!', sectionId: 'u5_u', tags: ['u-ou'] },
+        ],
+        texts: [
+          {
+            id: 'lj1_u5_t1',
+            title: 'À la buvette',
+            sentences: [
+              { id: 'u5_s1', fr: 'Ce soir, on va regarder le spectacle.', de: 'Heute Abend schauen wir uns die Vorstellung an.' },
+              { id: 'u5_s2', fr: 'Avant, Malik a soif.', de: 'Vorher hat Malik Durst.' },
+              { id: 'u5_s3', fr: 'Bonjour, je voudrais un jus de fruits, s’il vous plaît.', de: 'Guten Tag, ich hätte gern einen Fruchtsaft, bitte.' },
+              { id: 'u5_s4', fr: 'Et avec ça ?', de: 'Sonst noch etwas?' },
+              { id: 'u5_s5', fr: 'Une crêpe aussi. Ça fait combien ?', de: 'Auch eine Crêpe. Was macht das?' },
+              { id: 'u5_s6', fr: 'Ça fait quatre euros.', de: 'Das macht vier Euro.' },
+              { id: 'u5_s7', fr: 'Merci, et bon spectacle !', de: 'Danke, und viel Spaß bei der Vorstellung!' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj1_u6',
+        title: 'Unité 6 – Au bord de la mer',
+        sections: [
+          { id: 'u6_adj', title: 'Femininum: Endkonsonant hörbar' },
+          { id: 'u6_eu', title: 'Wetter: eu [ø]' },
+          { id: 'u6_ill', title: 'ill und eil: [j]' },
+        ],
+        vocab: [
+          { id: 'u6_01', fr: 'petite', de: 'klein (weiblich)', sectionId: 'u6_adj', contrast: 'petit' },
+          { id: 'u6_02', fr: 'grande', de: 'groß (weiblich)', sectionId: 'u6_adj', contrast: 'grand' },
+          { id: 'u6_03', fr: 'contente', de: 'froh (weiblich)', sectionId: 'u6_adj', tags: ['nasal'], contrast: 'content' },
+          { id: 'u6_04', fr: 'blanche', de: 'weiß (weiblich)', sectionId: 'u6_adj', tags: ['nasal'], contrast: 'blanc' },
+          { id: 'u6_05', fr: 'grise', de: 'grau (weiblich)', sectionId: 'u6_adj', contrast: 'gris' },
+          { id: 'u6_06', fr: 'Il pleut.', de: 'Es regnet.', sectionId: 'u6_eu' },
+          { id: 'u6_07', fr: 'un peu', de: 'ein wenig', sectionId: 'u6_eu' },
+          { id: 'u6_08', fr: 'Il fait beau.', de: 'Es ist schönes Wetter.', sectionId: 'u6_eu' },
+          { id: 'u6_09', fr: 'Il fait quel temps ?', de: 'Wie ist das Wetter?', sectionId: 'u6_eu' },
+          { id: 'u6_10', fr: 'le soleil', de: 'die Sonne', sectionId: 'u6_ill' },
+          { id: 'u6_11', fr: 'la vieille ville', de: 'die Altstadt', sectionId: 'u6_ill' },
+          { id: 'u6_12', fr: 'une famille', de: 'eine Familie', sectionId: 'u6_ill' },
+          { id: 'u6_13', fr: 'Je suis fatiguée.', de: 'Ich bin müde.', sectionId: 'u6_ill' },
+        ],
+        texts: [
+          {
+            id: 'lj1_u6_t1',
+            title: 'Une sortie à la mer',
+            sentences: [
+              { id: 'u6_s1', fr: 'Aujourd’hui, il fait beau.', de: 'Heute ist schönes Wetter.' },
+              { id: 'u6_s2', fr: 'On passe la journée à la plage.', de: 'Wir verbringen den Tag am Strand.' },
+              { id: 'u6_s3', fr: 'Regarde, là-bas, un dauphin !', de: 'Schau mal, da drüben, ein Delfin!' },
+              { id: 'u6_s4', fr: 'Il est petit, il est gris.', de: 'Er ist klein, er ist grau.' },
+              { id: 'u6_s5', fr: 'Après, on visite la vieille ville.', de: 'Danach besichtigen wir die Altstadt.' },
+              { id: 'u6_s6', fr: 'Lina est fatiguée, mais contente.', de: 'Lina ist müde, aber froh.' },
+              { id: 'u6_s7', fr: 'Le soir, on rentre en bateau.', de: 'Abends fahren wir mit dem Boot zurück.' },
             ],
           },
         ],
