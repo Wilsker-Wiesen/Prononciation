@@ -2,6 +2,7 @@
 import { useRef, useState } from 'react';
 import { exportPackZip, importPackFromUrl, importPackZip } from '../content/pack';
 import { demoPack } from '../content/demo';
+import { unitPacks } from '../content/units';
 import { conjugationPack } from '../content/conjugation';
 import { navigate, useApp } from '../state/appState';
 import { deletePack, savePack } from '../storage/db';
@@ -97,6 +98,7 @@ export function PacksView() {
           <div className="row">
             <button className="btn ghost" onClick={async () => { await savePack(demoPack()); await refreshPacks(); }}>Beispiel</button>
             <button className="btn ghost" onClick={async () => { await savePack(conjugationPack()); await refreshPacks(); }}>Konjugation</button>
+            <button className="btn ghost" onClick={async () => { for (const p of unitPacks()) await savePack(p); await refreshPacks(); }}>Lernjahre</button>
           </div>
         </div>
       </div>

@@ -7,6 +7,7 @@ import { modelOption } from '../asr/models';
 import type { ModelSource } from '../asr/modelLoader';
 import { demoPack, DEMO_PACK_ID } from '../content/demo';
 import { conjugationPack, CONJUGATION_VERSION } from '../content/conjugation';
+import { unitPacks, UNITS_VERSION } from '../content/units';
 import { getPack, listPacks, loadSettings, savePack, saveSettings } from '../storage/db';
 import { DEFAULT_SETTINGS, type Pack, type Settings } from '../types/content';
 
@@ -44,6 +45,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if ((s.conjugationVersion ?? 0) < CONJUGATION_VERSION) {
           await savePack(conjugationPack());
           s = { ...s, conjugationVersion: CONJUGATION_VERSION };
+          await saveSettings(s);
+        }
+        // Eigene Übungen je Lernjahr und Unité, gleiches Verfahren
+        if ((s.unitsVersion ?? 0) < UNITS_VERSION) {
+          for (const p of unitPacks()) await savePack(p);
+          s = { ...s, unitsVersion: UNITS_VERSION };
           await saveSettings(s);
         }
         setSettings(s);

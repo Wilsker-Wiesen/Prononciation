@@ -154,6 +154,8 @@ export interface Settings {
   learnerName: string;
   /** zuletzt installierte Version des eingebauten Konjugationspakets */
   conjugationVersion: number;
+  /** zuletzt installierte Version der eingebauten Übungen je Lernjahr und Unité */
+  unitsVersion: number;
   /** Töne und Vibration bei Erfolgen */
   soundEnabled: boolean;
   /** bevorzugte Gerätestimme (leer = automatisch die beste französische) */
@@ -172,6 +174,7 @@ export const DEFAULT_SETTINGS: Settings = {
   showIpa: true,
   learnerName: '',
   conjugationVersion: 0,
+  unitsVersion: 0,
   soundEnabled: true,
   ttsVoice: '',
 };

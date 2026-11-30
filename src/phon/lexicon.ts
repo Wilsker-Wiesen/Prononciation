@@ -76,7 +76,7 @@ export const LEXICON: Record<string, string> = {
   sens: 'sɑ̃s', os: 'ɔs', mars: 'maʁs', virus: 'viʁys', campus: 'kɑ̃pys', cactus: 'kaktys',
   autobus: 'otobys', atlas: 'atlas', maïs: 'mais', jadis: 'ʒadis', hélas: 'elas', gratis: 'ɡʁatis',
   bonus: 'bonys', ananas: 'anana', vis: 'vis', index: 'ɛ̃dɛks', gaz: 'ɡaz', jazz: 'dʒaz',
-  club: 'klœb', web: 'wɛb', snob: 'snɔb', cap: 'kap', stop: 'stɔp', slip: 'slip', top: 'tɔp', chef: 'ʃɛf',
+  club: 'klœb', rap: 'ʁap', pop: 'pɔp', 'hip-hop': 'ipɔp', 'ping-pong': 'piŋpɔŋ', web: 'wɛb', snob: 'snɔb', cap: 'kap', stop: 'stɔp', slip: 'slip', top: 'tɔp', chef: 'ʃɛf',
   clef: 'kle', cerf: 'sɛʁ', nerf: 'nɛʁ', album: 'albɔm', maximum: 'maksimɔm', minimum: 'minimɔm',
   forum: 'fɔʁɔm', aquarium: 'akwaʁjɔm', rhum: 'ʁɔm', parfum: 'paʁfœ̃', examen: 'ɛɡzamɛ̃', amen: 'amɛn',
   abdomen: 'abdɔmɛn', spécimen: 'spesimɛn', hymne: 'imn', gymnase: 'ʒimnaz', gymnastique: 'ʒimnastik',

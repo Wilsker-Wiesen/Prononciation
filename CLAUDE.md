@@ -90,6 +90,10 @@ Frei: Themen, Kommunikationsziele, Grammatik, einzelne Grundwortschatz-Wörter i
 (nur Themen/Grammatik/Laute) liefert die Material-Sitzung. Offen bei Jan: Nennung „passend zu Découvertes 1, Unité 3“
 oder neutral nach Lernjahr/Thema; Gegenleser (Muttersprache); erst Probe mit 2 Unités aus Band 1. Klett-Import bleibt
 als private Funktion.
+Jan (30.11.2026): Wortschatz muss zum Lernstand passen; Orientierung an den Klett-Wortlisten ist gewollt und legitim
+(ähnliche Progression auch in anderen Lehrwerken). Umsetzung: Klett-Liste nur lokal als Filter „welche Wörter sind bis
+Unité X bekannt“, Sätze selbst formulieren, Liste nicht abbilden (keine Übersetzungen, Reihenfolge, Vollständigkeit).
+Benennung entschieden (30.11.2026): nur „Lernjahr 1, Unité 3“ – kein Lehrwerkname, kein Verlagsname in App oder Repo.
 
 ## Offene Punkte (Stand 30.11.2026)
 

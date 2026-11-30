@@ -10,6 +10,7 @@
 import { writeFileSync } from 'node:fs';
 import { conjugationPack } from '../src/content/conjugation.ts';
 import { demoPack } from '../src/content/demo.ts';
+import { unitPacks } from '../src/content/units.ts';
 import { PHENOMENA } from '../src/phon/phenomena.ts';
 import { normalizeTtsText, ttsKey } from '../src/audio/ttsKey.ts';
 
@@ -33,7 +34,7 @@ if (sample) {
     'Et toi, tu habites où ?', 'Nous sommes dans la même classe.',
   ].forEach(add);
 } else {
-  for (const pack of [conjugationPack(), demoPack()]) {
+  for (const pack of [conjugationPack(), demoPack(), ...unitPacks()]) {
     for (const l of pack.lessons) {
       for (const v of l.vocab) add(v.fr);
       for (const t of l.texts) for (const s of t.sentences) add(s.fr);
