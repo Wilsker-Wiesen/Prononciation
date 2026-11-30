@@ -209,3 +209,18 @@ describe('G2P – Graphemspannen und Modellraum', () => {
     expect(phoneDistance('a', 'p')).toBe(1);
   });
 });
+
+describe('G2P Französisch – „y“ als Gleitlaut und keine Liaison vor „et“', () => {
+  it.each([
+    ['Il y a un gâteau.', 'il j a œ̃ ɡato'],
+    ['Il y en a deux.', 'il j ɑ̃n‿a dø'],
+    ['On y va !', 'ɔ̃n‿i va'],
+    ['Ils y vont.', 'ilz‿i vɔ̃'],
+    ['Il est petit et gris.', 'il ɛ pəti e ɡʁi'],
+    ['vous et moi', 'vu e mwa'],
+    ['Il est grand et beau.', 'il ɛ ɡʁɑ̃ e bo'],
+    ['vingt et un', 'vɛ̃t‿e œ̃'],
+  ])('%s → %s', (text, expected) => {
+    expect(ipa(text)).toBe(expected);
+  });
+});

@@ -560,6 +560,8 @@ function applyLiaison(words: PhonWord[]): void {
     if (w2.phones[0]!.ipa === 'w' && !/^o/.test(w2.lower)) continue;
     if (w2.phones[0]!.ipa === 'j' && w2.lower !== 'yeux' && /^y/.test(w2.lower)) continue;
     if (w1.lower === 'et') continue;
+    // Vor „et“ keine Liaison (petit et gris, vous et moi) – außer in Zahlwörtern (vingt‿et un)
+    if (w2.lower === 'et' && w1.lower !== 'vingt') continue;
     let cls: 'obligatory' | 'optional' | 'none';
     if (w1.tight) cls = 'obligatory';
     else if (OBLIGATORY_BEFORE_VOWEL.has(w1.lower)) cls = 'obligatory';
@@ -579,6 +581,18 @@ function applyLiaison(words: PhonWord[]): void {
       if (oral) w1.phones[lastIdx] = { ...last, ipa: oral, tag: undefined };
     }
     w1.phones.push({ ipa: latent, ...span, liaison: cls, optional: cls === 'optional' });
+  }
+}
+
+/** „y“ vor Vokal wird zum Gleitlaut: il y a [ilja], il y en a [iljɑ̃na]; vor Konsonant bleibt [i] (on y va). */
+function glideY(words: PhonWord[]): void {
+  for (let i = 0; i < words.length - 1; i++) {
+    const w = words[i]!;
+    if (w.lower !== 'y' || w.boundaryAfter || w.phones.length !== 1 || w.phones[0]!.ipa !== 'i') continue;
+    const first = words[i + 1]!.phones[0];
+    if (first && isVowelOrGlide(first.ipa) && first.ipa !== 'j' && first.ipa !== 'w' && first.ipa !== 'ɥ') {
+      w.phones[0] = { ...w.phones[0]!, ipa: 'j' };
+    }
   }
 }
 
@@ -674,6 +688,7 @@ export function transcribe(text: string): Transcription {
     words.push(w);
   }
   applyLiaison(words);
+  glideY(words);
   // Fakultatives Schwa am Wortende vor Vokal entfällt; am Gruppenende bleibt es fakultativ.
   return { text: normalized, words };
 }
