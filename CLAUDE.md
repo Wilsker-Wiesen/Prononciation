@@ -95,7 +95,8 @@ eigene Übungen je Unité (15–25 Einträge: Wörter, kurze Sätze, Minimalpaar
 Nicht übernehmen: Klett-Audio, Lektions- und Beispielsätze, Vokabelliste als Ganzes (Datenbankschutz § 87b UrhG).
 Frei: Themen, Kommunikationsziele, Grammatik, einzelne Grundwortschatz-Wörter in eigenen Sätzen. Das Gerüst je Unité
 (Themen, Grammatik, Lautschwerpunkte) baut die Code-Sitzung selbst; Quellen und Regeln: `HERSTELLUNG.md`, Abschnitt 8.
-Stand: Lernjahr 1, Unité 1–6 fertig (`src/content/units.ts`), noch nicht gegengelesen. Offen bei Jan: Gegenleser
+Stand: Lernjahr 1, Unité 1–6 und Lernjahr 2, Unité 1–2 fertig (`src/content/units.ts`), noch nicht gegengelesen.
+Grammatik und Aussprache-Schwerpunkte je Atelier stehen im Inhaltsverzeichnis der Buchübertragung (`00 Vorspann und Inhalt.md`). Offen bei Jan: Gegenleser
 (Muttersprache). Klett-Import bleibt als private Funktion.
 Jan (30.11.2026): Wortschatz muss zum Lernstand passen; Orientierung an den Klett-Wortlisten ist gewollt und legitim
 (ähnliche Progression auch in anderen Lehrwerken). Umsetzung: Klett-Liste nur lokal als Filter „welche Wörter sind bis
