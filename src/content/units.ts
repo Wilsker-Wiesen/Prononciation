@@ -8,9 +8,9 @@
 import { PACK_FORMAT_VERSION, type Pack } from '../types/content';
 
 /** Bei inhaltlichen Änderungen erhöhen: Die Pakete werden dann neu installiert. */
-export const UNITS_VERSION = 3;
+export const UNITS_VERSION = 4;
 
-export const UNITS_PACK_IDS = { lj1: 'pack_lj1' } as const;
+export const UNITS_PACK_IDS = { lj1: 'pack_lj1', lj2: 'pack_lj2' } as const;
 
 const now = '2026-11-30T00:00:00.000Z';
 
@@ -275,6 +275,105 @@ export function lernjahr1Pack(): Pack {
   };
 }
 
+export function lernjahr2Pack(): Pack {
+  return {
+    id: UNITS_PACK_IDS.lj2,
+    title: 'Lernjahr 2',
+    source: 'Eigene Übungen (keine Verlagsinhalte)',
+    level: 'Lernjahr 2',
+    author: 'Prononciation',
+    rightsNote: 'Inhalte der App, frei verwendbar.',
+    sortKey: 'lj2',
+    formatVersion: PACK_FORMAT_VERSION,
+    createdAt: now,
+    updatedAt: now,
+    lessons: [
+      {
+        id: 'lj2_u1',
+        title: 'Unité 1 – Retour au collège',
+        sections: [
+          { id: 'l2u1_pl', title: 'Plural am Stamm hörbar' },
+          { id: 'l2u1_beau', title: 'beau, bel, belle' },
+          { id: 'l2u1_bet', title: 'Betonung am Ende der Wortgruppe' },
+        ],
+        vocab: [
+          { id: 'l2u1_01', fr: 'il veut', de: 'er will', sectionId: 'l2u1_pl', tags: ['3pl'], contrast: 'ils veulent' },
+          { id: 'l2u1_02', fr: 'elles peuvent', de: 'sie können', sectionId: 'l2u1_pl', tags: ['3pl'], contrast: 'elle peut' },
+          { id: 'l2u1_03', fr: 'il lit', de: 'er liest', sectionId: 'l2u1_pl', tags: ['3pl'], contrast: 'ils lisent' },
+          { id: 'l2u1_04', fr: 'elles écrivent', de: 'sie schreiben', sectionId: 'l2u1_pl', tags: ['3pl', 'liaison'], contrast: 'elle écrit' },
+          { id: 'l2u1_05', fr: 'Nous voulons lire une BD.', de: 'Wir wollen einen Comic lesen.', sectionId: 'l2u1_pl' },
+          { id: 'l2u1_06', fr: 'un beau pantalon', de: 'eine schöne Hose', sectionId: 'l2u1_beau' },
+          { id: 'l2u1_07', fr: 'un bel anorak', de: 'ein schöner Anorak', sectionId: 'l2u1_beau' },
+          { id: 'l2u1_08', fr: 'une belle robe', de: 'ein schönes Kleid', sectionId: 'l2u1_beau' },
+          { id: 'l2u1_09', fr: 'un nouvel ami', de: 'ein neuer Freund', sectionId: 'l2u1_beau' },
+          { id: 'l2u1_10', fr: 'Elle porte une nouvelle jupe.', de: 'Sie trägt einen neuen Rock.', sectionId: 'l2u1_beau' },
+          { id: 'l2u1_11', fr: 'Elle a l’air triste.', de: 'Sie sieht traurig aus.', sectionId: 'l2u1_bet' },
+          { id: 'l2u1_12', fr: 'Il est en colère.', de: 'Er ist wütend.', sectionId: 'l2u1_bet' },
+          { id: 'l2u1_13', fr: 'C’est dommage !', de: 'Schade!', sectionId: 'l2u1_bet' },
+          { id: 'l2u1_14', fr: 'le garçon qui porte des lunettes', de: 'der Junge, der eine Brille trägt', sectionId: 'l2u1_bet' },
+          { id: 'l2u1_15', fr: 'le livre que je lis', de: 'das Buch, das ich lese', sectionId: 'l2u1_bet' },
+          { id: 'l2u1_16', fr: 'le collège où on travaille', de: 'die Schule, in der wir arbeiten', sectionId: 'l2u1_bet' },
+        ],
+        texts: [
+          {
+            id: 'lj2_u1_t1',
+            title: 'Le premier jour',
+            sentences: [
+              { id: 'l2u1_s1', fr: 'C’est la rentrée, et Lina est en forme.', de: 'Die Schule fängt wieder an, und Lina ist gut drauf.' },
+              { id: 'l2u1_s2', fr: 'Elle porte une belle chemise bleue.', de: 'Sie trägt ein schönes blaues Hemd.' },
+              { id: 'l2u1_s3', fr: 'Malik arrive en retard, comme toujours.', de: 'Malik kommt zu spät, wie immer.' },
+              { id: 'l2u1_s4', fr: 'Il a l’air triste. Qu’est-ce qu’il y a ?', de: 'Er sieht traurig aus. Was ist los?' },
+              { id: 'l2u1_s5', fr: 'Il ne trouve plus son cahier.', de: 'Er findet sein Heft nicht mehr.' },
+              { id: 'l2u1_s6', fr: 'On peut chercher ensemble, si tu veux.', de: 'Wir können zusammen suchen, wenn du willst.' },
+              { id: 'l2u1_s7', fr: 'Merci, tu es vraiment sympa !', de: 'Danke, du bist echt nett!' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj2_u2',
+        title: 'Unité 2 – Sous la ville',
+        sections: [
+          { id: 'l2u2_dre', title: 'Verben auf -dre: Plural hörbar' },
+          { id: 'l2u2_pc', title: 'Passé composé: je marche – j’ai marché' },
+          { id: 'l2u2_eux', title: 'Endung -eux oder -euse' },
+        ],
+        vocab: [
+          { id: 'l2u2_01', fr: 'il attend', de: 'er wartet', sectionId: 'l2u2_dre', tags: ['3pl'], contrast: 'ils attendent' },
+          { id: 'l2u2_02', fr: 'elles entendent', de: 'sie hören', sectionId: 'l2u2_dre', tags: ['3pl', 'liaison'], contrast: 'elle entend' },
+          { id: 'l2u2_03', fr: 'ils répondent', de: 'sie antworten', sectionId: 'l2u2_dre', tags: ['3pl'], contrast: 'il répond' },
+          { id: 'l2u2_04', fr: 'J’entends un bruit.', de: 'Ich höre ein Geräusch.', sectionId: 'l2u2_dre' },
+          { id: 'l2u2_05', fr: 'Attends-moi !', de: 'Warte auf mich!', sectionId: 'l2u2_dre' },
+          { id: 'l2u2_06', fr: 'j’ai marché', de: 'ich bin gegangen', sectionId: 'l2u2_pc', contrast: 'je marche' },
+          { id: 'l2u2_07', fr: 'Nous avons allumé la lampe.', de: 'Wir haben die Lampe angemacht.', sectionId: 'l2u2_pc', tags: ['liaison'] },
+          { id: 'l2u2_08', fr: 'Hier, ils ont gagné le concours.', de: 'Gestern haben sie den Wettbewerb gewonnen.', sectionId: 'l2u2_pc', tags: ['liaison'] },
+          { id: 'l2u2_09', fr: 'Tu as changé de chemin ?', de: 'Hast du den Weg gewechselt?', sectionId: 'l2u2_pc' },
+          { id: 'l2u2_10', fr: 'Elle a continué seule.', de: 'Sie ist allein weitergegangen.', sectionId: 'l2u2_pc' },
+          { id: 'l2u2_11', fr: 'mystérieuse', de: 'geheimnisvoll (weiblich)', sectionId: 'l2u2_eux', contrast: 'mystérieux' },
+          { id: 'l2u2_12', fr: 'dangereux', de: 'gefährlich (männlich)', sectionId: 'l2u2_eux', contrast: 'dangereuse' },
+          { id: 'l2u2_13', fr: 'courageuse', de: 'mutig (weiblich)', sectionId: 'l2u2_eux', contrast: 'courageux' },
+          { id: 'l2u2_14', fr: 'Le tunnel est sombre et dangereux.', de: 'Der Tunnel ist dunkel und gefährlich.', sectionId: 'l2u2_eux' },
+        ],
+        texts: [
+          {
+            id: 'lj2_u2_t1',
+            title: 'Dans le souterrain',
+            sentences: [
+              { id: 'l2u2_s1', fr: 'Hier soir, nous avons visité un tunnel secret.', de: 'Gestern Abend haben wir einen geheimen Tunnel besichtigt.' },
+              { id: 'l2u2_s2', fr: 'Le guide a allumé une lampe.', de: 'Der Führer hat eine Lampe angemacht.' },
+              { id: 'l2u2_s3', fr: 'Tout à coup, Malik entend un bruit.', de: 'Plötzlich hört Malik ein Geräusch.' },
+              { id: 'l2u2_s4', fr: 'Beurk, un rat !', de: 'Igitt, eine Ratte!' },
+              { id: 'l2u2_s5', fr: 'Moi, j’ai peur, mais Lina continue.', de: 'Ich habe Angst, aber Lina geht weiter.' },
+              { id: 'l2u2_s6', fr: 'Elle est vraiment courageuse.', de: 'Sie ist wirklich mutig.' },
+              { id: 'l2u2_s7', fr: 'Après une heure, nous avons retrouvé la lumière.', de: 'Nach einer Stunde haben wir das Licht wiedergefunden.' },
+            ],
+          },
+        ],
+      },
+    ],
+  };
+}
+
 export function unitPacks(): Pack[] {
-  return [lernjahr1Pack()];
+  return [lernjahr1Pack(), lernjahr2Pack()];
 }
