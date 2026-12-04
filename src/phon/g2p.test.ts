@@ -224,3 +224,14 @@ describe('G2P Französisch – „y“ als Gleitlaut und keine Liaison vor „et
     expect(ipa(text)).toBe(expected);
   });
 });
+
+describe('G2P Französisch – „geu“', () => {
+  it.each([
+    ['courageux', 'kuʁaʒø'],
+    ['courageuse', 'kuʁaʒøz'],
+    ['nageur', 'naʒœʁ'],
+    ['mangeons', 'mɑ̃ʒɔ̃'],
+  ])('%s → %s', (text, expected) => {
+    expect(ipa(text)).toBe(expected);
+  });
+});

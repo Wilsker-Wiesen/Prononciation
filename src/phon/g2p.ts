@@ -339,7 +339,7 @@ const RULES: Rule[] = [
   { g: 'q', out: 'k' },
   { g: 'gn', left: /.+/, out: 'ɲ' },
   { g: 'gu', right: EIY, out: 'ɡ' },
-  { g: 'ge', right: /^[aou]/, out: 'ʒ' },
+  { g: 'ge', right: /^[ao]/, out: 'ʒ' }, // mangeons, geai; „geu“ läuft über g + eu (courageux [ʒø], nageur [ʒœ])
   { g: 'g', right: EIY, out: 'ʒ' },
   { g: 'gg', out: 'ɡ' },
   { g: 'g', right: END_S, out: finalSilent('', 'g') },
