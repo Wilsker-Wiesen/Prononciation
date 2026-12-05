@@ -103,7 +103,7 @@ export const LEXICON: Record<string, string> = {
   démocratie: 'demɔkʁasi', diplomatie: 'diplɔmasi', 'cœur': 'kœʁ', 'sœur': 'sœʁ', 'sœurs': 'sœʁ',
   pleurer: 'plœʁe', beurre: 'bœʁ', heure: 'œʁ', heures: 'œʁ(z)', meuble: 'mœbl', jeune: 'ʒœn', jeunes: 'ʒœn',
   neuf_: 'nœv', zone: 'zon', téléphone: 'telefɔn', amer: 'amɛʁ', hiver: 'ivɛʁ', cancer: 'kɑ̃sɛʁ', enfer: 'ɑ̃fɛʁ',
-  super: 'sypɛʁ', hyper: 'ipɛʁ', fier: 'fjɛʁ', fière: 'fjɛʁ', cuiller: 'kɥijɛʁ', mer: 'mɛʁ', fer: 'fɛʁ',
+  super: 'sypɛʁ', hyper: 'ipɛʁ', fier: 'fjɛʁ', fière: 'fjɛʁ', cuiller: 'kɥijɛʁ', cuillère: 'kɥijɛʁ', cuillères: 'kɥijɛʁ', mer: 'mɛʁ', fer: 'fɛʁ',
   ver: 'vɛʁ', cher: 'ʃɛʁ', chère: 'ʃɛʁ', hier_: 'jɛʁ', mister: 'mistɛʁ', poster: 'pɔstɛʁ', revolver: 'ʁevɔlvɛʁ',
   rire: 'ʁiʁ', pire: 'piʁ', lire: 'liʁ', dire: 'diʁ', écrire: 'ekʁiʁ', faire: 'fɛʁ', boire: 'bwaʁ',
   croire: 'kʁwaʁ', voir: 'vwaʁ', avoir: 'avwaʁ', pouvoir: 'puvwaʁ', vouloir: 'vulwaʁ', savoir: 'savwaʁ',

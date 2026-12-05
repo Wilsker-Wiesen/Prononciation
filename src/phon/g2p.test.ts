@@ -235,3 +235,14 @@ describe('G2P Französisch – „geu“', () => {
     expect(ipa(text)).toBe(expected);
   });
 });
+
+describe('G2P Französisch – „ui“ nach Obstruent + Liquid', () => {
+  it.each([
+    ['fruit', 'fʁɥi'],
+    ['pluie', 'plɥi'],
+    ['construire', 'kɔ̃stʁɥiʁ'],
+    ['cuillère', 'kɥijɛʁ'],
+  ])('%s → %s', (text, expected) => {
+    expect(ipa(text)).toBe(expected);
+  });
+});

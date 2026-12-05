@@ -187,7 +187,8 @@ function iRule(c: Ctx): string {
 function uRule(c: Ctx): string {
   const { before, after } = c;
   if (!pronouncedVowelFollows(after)) return 'y';
-  if (afterObstruentLiquid(before)) return 'y ɥ?';
+  // „ui“ bleibt auch nach Obstruent + Liquid einsilbig (fruit, bruit, pluie)
+  if (afterObstruentLiquid(before) && !after.startsWith('i')) return 'y ɥ?';
   return 'ɥ';
 }
 

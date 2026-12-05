@@ -8,7 +8,7 @@
 import { PACK_FORMAT_VERSION, type Pack } from '../types/content';
 
 /** Bei inhaltlichen Änderungen erhöhen: Die Pakete werden dann neu installiert. */
-export const UNITS_VERSION = 4;
+export const UNITS_VERSION = 5;
 
 export const UNITS_PACK_IDS = { lj1: 'pack_lj1', lj2: 'pack_lj2' } as const;
 
@@ -366,6 +366,93 @@ export function lernjahr2Pack(): Pack {
               { id: 'l2u2_s5', fr: 'Moi, j’ai peur, mais Lina continue.', de: 'Ich habe Angst, aber Lina geht weiter.' },
               { id: 'l2u2_s6', fr: 'Elle est vraiment courageuse.', de: 'Sie ist wirklich mutig.' },
               { id: 'l2u2_s7', fr: 'Après une heure, nous avons retrouvé la lumière.', de: 'Nach einer Stunde haben wir das Licht wiedergefunden.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj2_u3',
+        title: 'Unité 3 – Week-end à la montagne',
+        sections: [
+          { id: 'l2u3_pl', title: 'Plural am Stamm hörbar: part – partent' },
+          { id: 'l2u3_etre', title: 'Passé composé mit être' },
+          { id: 'l2u3_nas', title: 'Nasal oder nicht: vient – viennent' },
+        ],
+        vocab: [
+          { id: 'l2u3_01', fr: 'il part', de: 'er fährt los', sectionId: 'l2u3_pl', tags: ['3pl'], contrast: 'ils partent' },
+          { id: 'l2u3_02', fr: 'ils doivent', de: 'sie müssen', sectionId: 'l2u3_pl', tags: ['3pl'], contrast: 'il doit' },
+          { id: 'l2u3_03', fr: 'elle sait', de: 'sie weiß', sectionId: 'l2u3_pl', tags: ['3pl'], contrast: 'elles savent' },
+          { id: 'l2u3_04', fr: 'elles sortent', de: 'sie gehen hinaus', sectionId: 'l2u3_pl', tags: ['3pl'], contrast: 'elle sort' },
+          { id: 'l2u3_05', fr: 'Je dois ranger ma chambre.', de: 'Ich muss mein Zimmer aufräumen.', sectionId: 'l2u3_pl' },
+          { id: 'l2u3_06', fr: 'Tu sais faire du ski ?', de: 'Kannst du Ski fahren?', sectionId: 'l2u3_pl' },
+          { id: 'l2u3_07', fr: 'je suis parti', de: 'ich bin losgefahren', sectionId: 'l2u3_etre', contrast: 'je pars' },
+          { id: 'l2u3_08', fr: 'Elle est venue hier.', de: 'Sie ist gestern gekommen.', sectionId: 'l2u3_etre' },
+          { id: 'l2u3_09', fr: 'Nous sommes descendus à pied.', de: 'Wir sind zu Fuß hinuntergegangen.', sectionId: 'l2u3_etre' },
+          { id: 'l2u3_10', fr: 'Ils sont arrivés en retard.', de: 'Sie sind zu spät angekommen.', sectionId: 'l2u3_etre' },
+          { id: 'l2u3_11', fr: 'Je ne sais rien.', de: 'Ich weiß nichts.', sectionId: 'l2u3_etre' },
+          { id: 'l2u3_12', fr: 'Il n’y a personne.', de: 'Es ist niemand da.', sectionId: 'l2u3_etre' },
+          { id: 'l2u3_13', fr: 'il vient', de: 'er kommt', sectionId: 'l2u3_nas', tags: ['3pl'], contrast: 'ils viennent' },
+          { id: 'l2u3_14', fr: 'mignon', de: 'süß (männlich)', sectionId: 'l2u3_nas', contrast: 'mignonne' },
+          { id: 'l2u3_15', fr: 'prochaine', de: 'nächste (weiblich)', sectionId: 'l2u3_nas', contrast: 'prochain' },
+          { id: 'l2u3_16', fr: 'un cousin', de: 'ein Cousin', sectionId: 'l2u3_nas', contrast: 'une cousine' },
+          { id: 'l2u3_17', fr: 'La semaine prochaine, je viens avec toi.', de: 'Nächste Woche komme ich mit dir.', sectionId: 'l2u3_nas' },
+        ],
+        texts: [
+          {
+            id: 'lj2_u3_t1',
+            title: 'Dans la neige',
+            sentences: [
+              { id: 'l2u3_s1', fr: 'Ce week-end, nous sommes partis à la montagne.', de: 'Dieses Wochenende sind wir in die Berge gefahren.' },
+              { id: 'l2u3_s2', fr: 'Mon oncle et ma cousine sont venus avec nous.', de: 'Mein Onkel und meine Cousine sind mit uns gekommen.' },
+              { id: 'l2u3_s3', fr: 'On est montés en téléphérique.', de: 'Wir sind mit der Seilbahn hochgefahren.' },
+              { id: 'l2u3_s4', fr: 'Là-haut, il y a beaucoup de neige.', de: 'Da oben liegt viel Schnee.' },
+              { id: 'l2u3_s5', fr: 'Malik est tombé, mais il n’a rien.', de: 'Malik ist hingefallen, aber ihm ist nichts passiert.' },
+              { id: 'l2u3_s6', fr: 'Le soir, personne ne veut sortir.', de: 'Am Abend will niemand mehr rausgehen.' },
+              { id: 'l2u3_s7', fr: 'C’était un super week-end !', de: 'Das war ein super Wochenende!' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj2_u4',
+        title: 'Unité 4 – À table',
+        sections: [
+          { id: 'l2u4_ui', title: '[i] oder [ɥi]: lit – lui' },
+          { id: 'l2u4_part', title: 'du, de la, des – und deux' },
+          { id: 'l2u4_qte', title: 'Mengen, il faut und en' },
+        ],
+        vocab: [
+          { id: 'l2u4_01', fr: 'lui', de: 'ihm, er', sectionId: 'l2u4_ui', contrast: 'lit' },
+          { id: 'l2u4_02', fr: 'huit', de: 'acht', sectionId: 'l2u4_ui' },
+          { id: 'l2u4_03', fr: 'la cuisine', de: 'die Küche', sectionId: 'l2u4_ui' },
+          { id: 'l2u4_04', fr: 'une cuillère', de: 'ein Löffel', sectionId: 'l2u4_ui' },
+          { id: 'l2u4_05', fr: 'Je suis dans la cuisine.', de: 'Ich bin in der Küche.', sectionId: 'l2u4_ui' },
+          { id: 'l2u4_06', fr: 'Depuis huit heures, il pleut.', de: 'Seit acht Uhr regnet es.', sectionId: 'l2u4_ui' },
+          { id: 'l2u4_07', fr: 'du pain', de: 'Brot', sectionId: 'l2u4_part', contrast: 'deux pains' },
+          { id: 'l2u4_08', fr: 'de l’huile', de: 'Öl', sectionId: 'l2u4_part' },
+          { id: 'l2u4_09', fr: 'des pommes de terre', de: 'Kartoffeln', sectionId: 'l2u4_part' },
+          { id: 'l2u4_10', fr: 'Tu bois du lait ?', de: 'Trinkst du Milch?', sectionId: 'l2u4_part' },
+          { id: 'l2u4_11', fr: 'il met', de: 'er legt, er stellt', sectionId: 'l2u4_part', tags: ['3pl'], contrast: 'ils mettent' },
+          { id: 'l2u4_12', fr: 'ils boivent', de: 'sie trinken', sectionId: 'l2u4_part', tags: ['3pl'], contrast: 'il boit' },
+          { id: 'l2u4_13', fr: 'beaucoup de sucre', de: 'viel Zucker', sectionId: 'l2u4_qte' },
+          { id: 'l2u4_14', fr: 'une bouteille d’eau', de: 'eine Flasche Wasser', sectionId: 'l2u4_qte' },
+          { id: 'l2u4_15', fr: 'Il faut deux cents grammes de farine.', de: 'Man braucht zweihundert Gramm Mehl.', sectionId: 'l2u4_qte' },
+          { id: 'l2u4_16', fr: 'Tu en veux ? Oui, j’en veux bien.', de: 'Möchtest du davon? Ja, gern.', sectionId: 'l2u4_qte' },
+          { id: 'l2u4_17', fr: 'On en prend deux.', de: 'Wir nehmen zwei davon.', sectionId: 'l2u4_qte', tags: ['liaison'] },
+          { id: 'l2u4_18', fr: 'Tu connais cette recette ?', de: 'Kennst du dieses Rezept?', sectionId: 'l2u4_qte' },
+        ],
+        texts: [
+          {
+            id: 'lj2_u4_t1',
+            title: 'Soirée crêpes',
+            sentences: [
+              { id: 'l2u4_s1', fr: 'Ce soir, Lina fait la cuisine pour sa famille.', de: 'Heute Abend kocht Lina für ihre Familie.' },
+              { id: 'l2u4_s2', fr: 'Pour les crêpes, il faut de la farine, du lait et du sucre.', de: 'Für die Crêpes braucht man Mehl, Milch und Zucker.' },
+              { id: 'l2u4_s3', fr: 'Malik met la table.', de: 'Malik deckt den Tisch.' },
+              { id: 'l2u4_s4', fr: 'Il est huit heures, tout le monde a faim.', de: 'Es ist acht Uhr, alle haben Hunger.' },
+              { id: 'l2u4_s5', fr: 'Tu veux du chocolat ? Oui, j’en veux bien !', de: 'Willst du Schokolade? Ja, gern!' },
+              { id: 'l2u4_s6', fr: 'Et toi, qu’est-ce que tu bois ?', de: 'Und du, was trinkst du?' },
+              { id: 'l2u4_s7', fr: 'Un jus de fruits, s’il te plaît.', de: 'Einen Fruchtsaft, bitte.' },
             ],
           },
         ],
