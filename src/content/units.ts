@@ -8,7 +8,7 @@
 import { PACK_FORMAT_VERSION, type Pack } from '../types/content';
 
 /** Bei inhaltlichen Änderungen erhöhen: Die Pakete werden dann neu installiert. */
-export const UNITS_VERSION = 5;
+export const UNITS_VERSION = 6;
 
 export const UNITS_PACK_IDS = { lj1: 'pack_lj1', lj2: 'pack_lj2' } as const;
 
@@ -453,6 +453,91 @@ export function lernjahr2Pack(): Pack {
               { id: 'l2u4_s5', fr: 'Tu veux du chocolat ? Oui, j’en veux bien !', de: 'Willst du Schokolade? Ja, gern!' },
               { id: 'l2u4_s6', fr: 'Et toi, qu’est-ce que tu bois ?', de: 'Und du, was trinkst du?' },
               { id: 'l2u4_s7', fr: 'Un jus de fruits, s’il te plaît.', de: 'Einen Fruchtsaft, bitte.' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj2_u5',
+        title: 'Unité 5 – Voyage en Bretagne',
+        sections: [
+          { id: 'l2u5_h', title: 'h muet oder h aspiré' },
+          { id: 'l2u5_met', title: 'Wetter und Jahreszeiten' },
+          { id: 'l2u5_pro', title: 'nous, vous und dire: Bindung hörbar' },
+        ],
+        vocab: [
+          { id: 'l2u5_01', fr: 'l’hiver', de: 'der Winter', sectionId: 'l2u5_h' },
+          { id: 'l2u5_02', fr: 'un hôtel', de: 'ein Hotel', sectionId: 'l2u5_h', tags: ['liaison'], contrast: 'un héros' },
+          { id: 'l2u5_03', fr: 'les hôtels', de: 'die Hotels', sectionId: 'l2u5_h', tags: ['liaison'], contrast: 'les héros' },
+          { id: 'l2u5_04', fr: 'Ma chambre est en haut.', de: 'Mein Zimmer ist oben.', sectionId: 'l2u5_h' },
+          { id: 'l2u5_05', fr: 'Là-haut, il y a un phare.', de: 'Da oben steht ein Leuchtturm.', sectionId: 'l2u5_h' },
+          { id: 'l2u5_06', fr: 'en hiver', de: 'im Winter', sectionId: 'l2u5_met', tags: ['liaison'] },
+          { id: 'l2u5_07', fr: 'en été', de: 'im Sommer', sectionId: 'l2u5_met', tags: ['liaison'] },
+          { id: 'l2u5_08', fr: 'au printemps', de: 'im Frühling', sectionId: 'l2u5_met' },
+          { id: 'l2u5_09', fr: 'Quel temps fait-il ?', de: 'Wie ist das Wetter?', sectionId: 'l2u5_met', tags: ['liaison'] },
+          { id: 'l2u5_10', fr: 'Il y a du vent et des nuages.', de: 'Es ist windig und wolkig.', sectionId: 'l2u5_met' },
+          { id: 'l2u5_11', fr: 'Il pleut presque tous les jours.', de: 'Es regnet fast jeden Tag.', sectionId: 'l2u5_met' },
+          { id: 'l2u5_12', fr: 'il dit', de: 'er sagt', sectionId: 'l2u5_pro', tags: ['3pl'], contrast: 'ils disent' },
+          { id: 'l2u5_13', fr: 'vous dites', de: 'ihr sagt', sectionId: 'l2u5_pro' },
+          { id: 'l2u5_14', fr: 'Elle nous attend.', de: 'Sie wartet auf uns.', sectionId: 'l2u5_pro', tags: ['liaison'] },
+          { id: 'l2u5_15', fr: 'Je vous invite.', de: 'Ich lade euch ein.', sectionId: 'l2u5_pro', tags: ['liaison'] },
+          { id: 'l2u5_16', fr: 'Ça ne me dit rien.', de: 'Dazu habe ich keine Lust.', sectionId: 'l2u5_pro' },
+          { id: 'l2u5_17', fr: 'Il dit qu’il fait froid.', de: 'Er sagt, dass es kalt ist.', sectionId: 'l2u5_pro' },
+        ],
+        texts: [
+          {
+            id: 'lj2_u5_t1',
+            title: 'Une carte de Bretagne',
+            sentences: [
+              { id: 'l2u5_s1', fr: 'Salut Malik, je t’écris de Bretagne.', de: 'Hallo Malik, ich schreibe dir aus der Bretagne.' },
+              { id: 'l2u5_s2', fr: 'Ici, le temps change tout le temps.', de: 'Hier ändert sich das Wetter ständig.' },
+              { id: 'l2u5_s3', fr: 'Le matin, il pleut, et l’après-midi, il fait beau.', de: 'Morgens regnet es, und nachmittags ist es schön.' },
+              { id: 'l2u5_s4', fr: 'À marée basse, la mer est très loin.', de: 'Bei Ebbe ist das Meer sehr weit weg.' },
+              { id: 'l2u5_s5', fr: 'Hier, nous avons mangé des galettes.', de: 'Gestern haben wir Galettes gegessen.' },
+              { id: 'l2u5_s6', fr: 'Le guide nous dit que les orages sont dangereux.', de: 'Der Führer sagt uns, dass Gewitter gefährlich sind.' },
+              { id: 'l2u5_s7', fr: 'Je te montre les photos samedi !', de: 'Ich zeige dir die Fotos am Samstag!' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'lj2_u6',
+        title: 'Unité 6 – Écrans et médias',
+        sections: [
+          { id: 'l2u6_ir', title: 'Verben auf -ir: choisit – choisissent' },
+          { id: 'l2u6_inv', title: 'Fragen mit Umstellung: -t- hörbar' },
+          { id: 'l2u6_flu', title: 'Flüssig sprechen: Bindung und Verkettung' },
+        ],
+        vocab: [
+          { id: 'l2u6_01', fr: 'il choisit', de: 'er wählt', sectionId: 'l2u6_ir', tags: ['3pl'], contrast: 'ils choisissent' },
+          { id: 'l2u6_02', fr: 'elles finissent', de: 'sie beenden', sectionId: 'l2u6_ir', tags: ['3pl'], contrast: 'elle finit' },
+          { id: 'l2u6_03', fr: 'Nous choisissons un film.', de: 'Wir suchen einen Film aus.', sectionId: 'l2u6_ir' },
+          { id: 'l2u6_04', fr: 'Tu finis ton exposé ?', de: 'Machst du dein Referat fertig?', sectionId: 'l2u6_ir' },
+          { id: 'l2u6_05', fr: 'une série', de: 'eine Serie', sectionId: 'l2u6_ir' },
+          { id: 'l2u6_06', fr: 'Aime-t-il les séries ?', de: 'Mag er Serien?', sectionId: 'l2u6_inv' },
+          { id: 'l2u6_07', fr: 'Regarde-t-elle la télé ?', de: 'Sieht sie fern?', sectionId: 'l2u6_inv' },
+          { id: 'l2u6_08', fr: 'Où vont-ils ?', de: 'Wohin gehen sie?', sectionId: 'l2u6_inv', tags: ['liaison'] },
+          { id: 'l2u6_09', fr: 'Peut-on télécharger ce podcast ?', de: 'Kann man diesen Podcast herunterladen?', sectionId: 'l2u6_inv', tags: ['liaison'] },
+          { id: 'l2u6_10', fr: 'Que choisis-tu ?', de: 'Was wählst du?', sectionId: 'l2u6_inv' },
+          { id: 'l2u6_11', fr: 'un écran', de: 'ein Bildschirm', sectionId: 'l2u6_flu', tags: ['liaison'] },
+          { id: 'l2u6_12', fr: 'les applications', de: 'die Apps', sectionId: 'l2u6_flu', tags: ['liaison'] },
+          { id: 'l2u6_13', fr: 'un abonnement', de: 'ein Abo', sectionId: 'l2u6_flu', tags: ['liaison'] },
+          { id: 'l2u6_14', fr: 'Je lui envoie un message.', de: 'Ich schicke ihm eine Nachricht.', sectionId: 'l2u6_flu' },
+          { id: 'l2u6_15', fr: 'Elle leur écrit souvent.', de: 'Sie schreibt ihnen oft.', sectionId: 'l2u6_flu' },
+          { id: 'l2u6_16', fr: 'Il passe trop de temps sur son smartphone.', de: 'Er verbringt zu viel Zeit am Smartphone.', sectionId: 'l2u6_flu' },
+        ],
+        texts: [
+          {
+            id: 'lj2_u6_t1',
+            title: 'Le podcast de la classe',
+            sentences: [
+              { id: 'l2u6_s1', fr: 'Notre classe fait un podcast sur les médias.', de: 'Unsere Klasse macht einen Podcast über Medien.' },
+              { id: 'l2u6_s2', fr: 'Lina pose des questions à ses amis.', de: 'Lina stellt ihren Freunden Fragen.' },
+              { id: 'l2u6_s3', fr: 'Malik regarde des séries tous les soirs.', de: 'Malik schaut jeden Abend Serien.' },
+              { id: 'l2u6_s4', fr: 'Sa sœur, elle, lit des romans.', de: 'Seine Schwester liest Romane.' },
+              { id: 'l2u6_s5', fr: 'Et toi, que choisis-tu : un livre ou un film ?', de: 'Und du, was wählst du: ein Buch oder einen Film?' },
+              { id: 'l2u6_s6', fr: 'Beaucoup d’élèves disent : les deux !', de: 'Viele Schüler sagen: beides!' },
+              { id: 'l2u6_s7', fr: 'On vous présente l’épisode vendredi !', de: 'Wir stellen euch die Folge am Freitag vor!' },
             ],
           },
         ],
