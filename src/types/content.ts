@@ -160,6 +160,8 @@ export interface Settings {
   soundEnabled: boolean;
   /** bevorzugte Gerätestimme (leer = automatisch die beste französische) */
   ttsVoice: string;
+  /** Vorbildstimme der App: abwechselnd Frau und Mann oder nur eine Seite */
+  modelVoicePref: 'wechsel' | 'f' | 'm';
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -177,6 +179,7 @@ export const DEFAULT_SETTINGS: Settings = {
   unitsVersion: 0,
   soundEnabled: true,
   ttsVoice: '',
+  modelVoicePref: 'wechsel',
 };
 
 export function newId(prefix = ''): string {

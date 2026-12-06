@@ -1,6 +1,95 @@
-Vorbildstimme: Piper-Stimme fr_FR-siwis-medium, trainiert auf der SIWIS French Speech Synthesis Database (University of Edinburgh, CC BY 4.0); ergänzend Kokoro-82M (Apache 2.0), Stimme ff_siwis, trainiert auf der SIWIS French Speech Synthesis Database (CC BY 4.0)
-549 Aufnahmen, Mittelwert 98.0 Punkte, Ersatzstimme bei 7 Texten.
+Vorbildstimmen (Mindestwert 80; aufgeführt sind Texte ohne Aufnahme dieser Stimme)
 
-Unter 80 Punkten (bitte nachhören):
-   76  A  Je regarde une BD dans la cour.
-   78  A  Aujourd'hui, il fait beau.
+Frauenstimme 1 (f1): 676 von 678 Texten, Mittel 97.7 Punkte
+     64  Beurk, un rat !
+     73  mignon
+Männerstimme 1 (m1): 649 von 678 Texten, Mittel 95.6 Punkte
+     37  bon
+     44  vous voulez
+     47  temps
+     49  tu sais
+     52  dans
+     54  tu / tout
+     61  banc
+     61  brune
+     63  le chat
+     65  teint
+     66  huit
+     67  long
+     69  elle veut
+     70  six euros
+     71  il lit
+     71  il prend
+     74  ils font
+     74  vous venez
+     75  content
+     75  loup
+     75  parlent
+     76  sans
+     76  tu sors
+     77  lu
+     78  Beurk, un rat !
+     78  je parle
+     78  lent
+     78  tu prends
+     79  il doit
+Frauenstimme 2 (f2): 651 von 678 Texten, Mittel 96.7 Punkte
+     33  loup
+     35  lu
+     41  long
+     64  mon
+     65  huit
+     67  rond
+     68  bain
+     69  Aujourd'hui, il fait beau.
+     69  ils appellent
+     70  il lit
+     72  nous jouons
+     73  Beurk, un rat !
+     74  grand
+     74  tu lis
+     74  une cuillère
+     75  tu sais
+     76  J'habite à Münster.
+     76  italien
+     76  tu prends
+     76  une
+     77  les héros
+     77  un ami
+     78  vont
+     78  vu
+     79  dessus
+     79  l'heure
+     79  lent
+Männerstimme 2 (m2): 650 von 678 Texten, Mittel 96.6 Punkte
+     24  mon
+     32  lu
+     39  blond
+     40  long
+     48  lui
+     49  blonde
+     53  trouvent
+     54  bain
+     56  une cuillère
+     57  loup
+     63  huit
+     65  un peu
+     70  brun
+     70  nous jouons
+     71  main
+     71  vous voyez
+     72  il lit
+     72  je joue
+     74  ils vont
+     74  nous
+     75  tu / tout
+     75  tu joues
+     76  Aujourd'hui, il fait beau.
+     76  vous étudiez
+     77  bon
+     78  dessus
+     79  Beurk, un rat !
+     79  ils mangent
+
+Von Hand ergänzt (nachhören): „Beurk, un rat !“ nur in Männerstimme 2 (79 Punkte; der Erkenner hört [ɜ] statt [œʁ]).
+Hinweis: Pocket TTS liefert bei gleichem Text dieselbe Aufnahme; Wiederholen hilft nicht, nur Umformulieren.

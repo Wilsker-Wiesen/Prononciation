@@ -100,6 +100,26 @@ Phonem-Erkenner geprüft (`tools/validate-model.mjs --manifest`), die beste je T
 python3 tools/tts-install.py --primary <entpacktes Zip A> --fallback <entpacktes Zip B> --out public/tts
 ```
 
+### Vier Stimmen (seit 06.12.2026)
+
+Zusätzlich zu siwis gibt es drei Stimmen aus der Hörverstehens-App EQT (Kyutai Pocket TTS mit Referenzstimmen
+aus CML-TTS, CC BY 4.0): Frauenstimme 2 (`f2/`, cml577), Männerstimme 1 (`m1/`, cml2114), Männerstimme 2
+(`m2/`, cml4937). Sie entstehen lokal auf dem Mac mit den Werkzeugen und Modellen aus `~/Developer/EQT`
+(nicht im Repository). Pocket TTS liefert bei gleichem Text immer dieselbe Aufnahme; bei schwachen Texten hilft
+nur Umformulieren.
+
+```bash
+npx tsx tools/tts-texts.ts texts.json
+~/Developer/EQT/.venv/bin/python tools/tts-local-synth.py texts.json takes/cml2114 pocket:cml2114   # je Stimme
+python3 tools/tts-voices.py --texts texts.json \
+  --voice "f1:f:Frauenstimme 1::takes/siwis" --voice "m1:m:Männerstimme 1:m1/:takes/cml2114" \
+  --voice "f2:f:Frauenstimme 2:f2/:takes/cml577" --voice "m2:m:Männerstimme 2:m2/:takes/cml4937"
+```
+
+Übernommen werden nur Aufnahmen mit mindestens 80 Punkten; vorhandene, nachgehörte siwis-Dateien bleiben.
+Die App wechselt bei jedem Abspielen desselben Textes zur nächsten Stimme (Einstellung „Vorbildstimme“:
+abwechselnd, nur Frauen-, nur Männerstimmen). Die Zusatzstimmen lädt der Service Worker erst beim Abspielen.
+
 Die App findet die Datei über einen Hash des normalisierten Textes (`src/audio/ttsKey.ts`). Rangfolge beim
 Abspielen: Paket-Aufnahme, dann Vorbildstimme, dann Gerätestimme (`src/audio/modelVoice.ts`). Nach Änderungen
 an eigenen Texten den Workflow erneut starten; fehlende Texte fallen automatisch auf die Gerätestimme zurück.

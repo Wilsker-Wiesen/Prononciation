@@ -5,6 +5,7 @@ import { MODEL_OPTIONS, modelOption } from '../asr/models';
 import { loadModel, modelSources, navigate, unloadModel, useApp, useModelStatus } from '../state/appState';
 import { clearRecordings, storageEstimate } from '../storage/db';
 import { formatBytes } from './components';
+import type { Settings } from '../types/content';
 import { GOAL_OPTIONS } from '../game/daily';
 import { setDailyGoal } from '../game/store';
 import { useGame } from './MissionsView';
@@ -120,6 +121,14 @@ export function SettingsView() {
           <input type="checkbox" checked={settings.showIpa} onChange={(e) => void updateSettings({ showIpa: e.target.checked })} />
           Lautschrift anzeigen
         </label>
+        <div className="row" style={{ marginBottom: 4 }}>
+          <label className="small" htmlFor="model-voice">Vorbildstimme</label>
+          <select id="model-voice" value={settings.modelVoicePref ?? 'wechsel'} onChange={(e) => void updateSettings({ modelVoicePref: e.target.value as Settings['modelVoicePref'] })}>
+            <option value="wechsel">Abwechselnd Frauen- und Männerstimmen</option>
+            <option value="f">Nur Frauenstimmen</option>
+            <option value="m">Nur Männerstimmen</option>
+          </select>
+        </div>
         <label className="check">
           <input type="checkbox" checked={settings.ttsFallback} onChange={(e) => void updateSettings({ ttsFallback: e.target.checked })} />
           Ersatzstimme des Geräts verwenden, wenn keine Aufnahme vorliegt

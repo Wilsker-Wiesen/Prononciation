@@ -8,6 +8,7 @@ import type { ModelSource } from '../asr/modelLoader';
 import { demoPack, DEMO_PACK_ID } from '../content/demo';
 import { conjugationPack, CONJUGATION_VERSION } from '../content/conjugation';
 import { unitPacks, UNITS_VERSION } from '../content/units';
+import { setVoicePreference } from '../audio/builtinAudio';
 import { getPack, listPacks, loadSettings, savePack, saveSettings } from '../storage/db';
 import { DEFAULT_SETTINGS, type Pack, type Settings } from '../types/content';
 
@@ -68,6 +69,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       return next;
     });
   }, []);
+
+  useEffect(() => setVoicePreference(settings.modelVoicePref ?? 'wechsel'), [settings.modelVoicePref]);
 
   const value = useMemo(() => ({ settings, updateSettings, packs, refreshPacks, ready }), [settings, updateSettings, packs, refreshPacks, ready]);
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

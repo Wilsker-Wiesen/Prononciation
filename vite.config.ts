@@ -36,7 +36,15 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,wasm,mjs,json,mp3}'],
         maximumFileSizeToCacheInBytes: 30 * 1024 * 1024,
         navigateFallbackDenylist: [/^\/models\//],
-        globIgnores: ['models/**'],
+        // Zusatzstimmen (tts/<unterordner>/) nicht vorab laden, sondern beim ersten Abspielen zwischenspeichern
+        globIgnores: ['models/**', 'tts/m1/**', 'tts/f2/**', 'tts/m2/**'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/tts\/[^/]+\/[^/]+\.mp3$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'tts-voices', expiration: { maxEntries: 4000 } },
+          },
+        ],
       },
     }),
   ],

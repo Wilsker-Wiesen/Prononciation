@@ -28,9 +28,11 @@ Auftraggeber und Nutzer: Jan Wilsker-Wiesen, Lehrer für Französisch und Sport 
   Fehlerkatalog `docs/Aussprachefehler.md`). Modell liegt im Release `models-v1` und wird beim Deploy nach `/models/` kopiert.
 - **Lehrwerk-Lautschrift** (`ipaRef`) wird nur angezeigt. Bewertet wird immer mit der eigenen Transkription, weil nur sie
   Wortgrenzen, stumme Endungen und Liaison markiert. `ipa` ist dagegen eine Vorgabe der Lehrkraft und ersetzt die Transkription.
-- **Vorbild abspielen** (`src/audio/modelVoice.ts`): Paket-Aufnahme → vorab erzeugte Vorbildstimme (`public/tts/`, Piper siwis,
-  7 Texte Kokoro; geprüft mit dem Erkenner, Mittel 98, zwei Sätze 76/78, von Jan nachgehört und in Ordnung) → Gerätestimme. Neu erzeugen: Workflow `tts.yml`, übernehmen mit
-  `tools/tts-install.py`.
+- **Vorbild abspielen** (`src/audio/modelVoice.ts`): Paket-Aufnahme → vorab erzeugte Vorbildstimmen (`public/tts/`) → Gerätestimme.
+  Vier Stimmen, bei jedem Abspielen die nächste: siwis (Piper, Hauptstimme; 7 Texte Kokoro) sowie aus EQT die von Jan
+  ausgewählten Pocket-TTS-Stimmen cml577 (`f2/`), cml2114 (`m1/`), cml4937 (`m2/`); cml7400 (Großmutter) bewusst nicht.
+  Erzeugen lokal mit `tools/tts-local-synth.py` (EQT-Werkzeuge), prüfen und übernehmen mit `tools/tts-voices.py`
+  (nur ≥ 80 Punkte, Prüfliste `public/tts/PRUEFLISTE.txt`); siwis alternativ über Workflow `tts.yml`. Siehe `docs/Entwicklung.md`.
 - **Aufnahme** (`src/audio/recorder.ts`): ein gemeinsamer AudioContext für alle Aufnahmen (iOS begrenzt Kontexte),
   parallel MediaRecorder als Rückfall, falls der Audio-Graph keine Daten liefert. Kein `navigator.audioSession` setzen
   (Verdacht: blockiert die Aufnahme auf dem iPad).
@@ -62,7 +64,8 @@ Auftraggeber und Nutzer: Jan Wilsker-Wiesen, Lehrer für Französisch und Sport 
   - Dateinamen vor jedem Vergleich oder Löschen auf NFC normalisieren (macOS liefert teils NFD; einmal ~230 Clips
     fälschlich gelöscht). Vor dem Löschen Schnittzeiten sichern.
   - Abschnittsnamen nur so, wie das Buch sie setzt; im Zweifel leer lassen.
-  - Jede Vorbildaufnahme (Clip oder TTS) mit dem Erkenner gegenprüfen (TTS: ≥ 80).
+  - Jede Vorbildaufnahme (Clip oder TTS) mit dem Erkenner gegenprüfen (TTS: ≥ 80). siwis liest „BD“ als
+    *boulevard*: solche Kürzel für die Synthese ausschreiben („bédé“).
 - Mac-Zugriff aus der Cloud: Jan startet `~/.local/bin/claude remote-control` in `~/Developer/Prononciation`; dann
   Sitzung in dieser Umgebung anlegen und ihr Aufträge schicken (Klett-Material bleibt dort).
 
