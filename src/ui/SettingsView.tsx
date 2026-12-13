@@ -170,8 +170,9 @@ export function SettingsView() {
           <p className="small">Belegt: {formatBytes(storage.usage)} von {formatBytes(storage.quota)}</p>
         )}
         <p className="muted small">
-          Diese App speichert alle Daten (Inhaltspakete, Aufnahmen, Lernstand, Modell) nur lokal im Browser dieses Geräts. Es gibt keinen Server der App,
-          keine Konten und keine Übertragung von Aufnahmen. Beim Löschen der Browserdaten werden auch diese Daten entfernt.
+          Diese App speichert alle Daten (Inhaltspakete, Aufnahmen, Lernstand, Modell) nur lokal im Browser dieses Geräts. Es gibt
+          keine Konten und keine Übertragung von Aufnahmen. Die Web-Version zählt nur anonym, wie oft sie gestartet wird – ohne Cookies,
+          ohne IP-Adresse, ohne Gerätekennung. Beim Löschen der Browserdaten werden auch diese Daten entfernt.
         </p>
       </div>
     </div>

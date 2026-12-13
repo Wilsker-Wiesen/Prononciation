@@ -2,8 +2,8 @@
 
 ## Datenschutz (DSGVO, Schulkontext NRW)
 
-**Grundsatz: Es gibt keinen Server der App.** Die App besteht aus statischen Dateien (HTML, JavaScript, WebAssembly).
-Alle Verarbeitung findet im Browser des jeweiligen Geräts statt.
+**Grundsatz: Alle Verarbeitung findet im Browser des jeweiligen Geräts statt.** Die App besteht aus statischen Dateien
+(HTML, JavaScript, WebAssembly). Einzige Ausnahme ist eine anonyme Zählung der App-Starts in der Web-Version (siehe unten).
 
 | Datenart | Wo gespeichert | Übertragung |
 | --- | --- | --- |
@@ -12,10 +12,17 @@ Alle Verarbeitung findet im Browser des jeweiligen Geräts statt.
 | Inhaltspakete (Vokabeln, Texte, Audio der Lehrkraft) | IndexedDB des Browsers | nur beim Import (vom Gerät oder einer vom Nutzer angegebenen URL) |
 | Erkennungsmodell | Cache-API des Browsers | einmaliger Download vom selben Server wie die App (GitHub Pages), beim mehrsprachigen Modell ersatzweise huggingface.co, oder von einem Schulserver |
 | Name (freiwillig, nur für den Export) | IndexedDB | nie |
+| App-Start (nur Web-Version auf github.io) | nichts auf dem Gerät | einmal je Start ein anonymer Zählimpuls an den Zähl-Server der Lehrkraft (Cloudflare) |
 
-Es werden keine Konten angelegt, keine Cookies gesetzt, keine Analyse-/Tracking-Dienste eingebunden.
+Es werden keine Konten angelegt, keine Cookies gesetzt und keine Analyse-/Tracking-Dienste Dritter eingebunden.
 
-**Externe Verbindungen** entstehen nur beim Laden der App selbst (Hosting, z. B. GitHub Pages) und beim einmaligen
+**Anonyme Nutzungszählung:** Die Web-Version meldet bei jedem Start nur den App-Namen an einen eigenen Zähl-Server
+der Lehrkraft (Cloudflare Workers, Cloudflare Inc., USA). Gespeichert wird dort ausschließlich eine Summe je Tag, Stunde,
+App, Land und Gerätetyp (Handy/Tablet/Computer). IP-Adresse und Browserkennung werden für die Verbindung technisch
+übermittelt, aber nicht gespeichert; es gibt keine Cookies, keine Geräte-Kennung und nichts, womit sich einzelne Personen
+oder Geräte wiedererkennen ließen. Die installierten Apps (iOS/Android) zählen nicht.
+
+**Externe Verbindungen** entstehen nur beim Laden der App selbst (Hosting, z. B. GitHub Pages), bei der anonymen Startzählung (siehe oben) und beim einmaligen
 Modell-Download (vom selben Server wie die App, also GitHub Pages, GitHub Inc., USA; beim mehrsprachigen Modell
 ersatzweise huggingface.co, Hugging Face Inc., USA; oder ein selbst gewählter Server). Dabei werden technisch
 IP-Adresse und Browserkennung an den jeweiligen Anbieter übermittelt – wie bei jedem Website-Aufruf. Es werden dabei
