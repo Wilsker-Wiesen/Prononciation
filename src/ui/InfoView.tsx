@@ -29,7 +29,10 @@ export function InfoView() {
         </p>
         {voiceCredit && <p className="muted small">Vorbildstimme: {voiceCredit}.</p>}
         <h3>Datenschutz</h3>
-        <p className="small">Keine Konten, kein Server, keine Übertragung von Aufnahmen. Alle Daten bleiben auf diesem Gerät.</p>
+        <p className="small">
+          Keine Konten, keine Übertragung von Aufnahmen. Alle Daten bleiben auf diesem Gerät. Die Web-Version zählt nur anonym, wie oft sie
+          gestartet wird – ohne Cookies, ohne IP-Adresse, ohne Gerätekennung.
+        </p>
         <h3>Urheberrecht</h3>
         <p className="small">
           Die App enthält kein Verlagsmaterial. Lehrkräfte stellen Inhalte als Pakete bereit und sind für die Nutzungsrechte der Audiodateien verantwortlich.
